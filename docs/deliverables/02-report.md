@@ -345,4 +345,4 @@ References used for method direction:
 5. Huang, S., Dossa, R. F. J., Raffin, A., Kanervisto, A., and Wang, W. "CleanRL: High-quality single-file implementations of deep reinforcement learning algorithms." Journal of Machine Learning Research, 2022. https://github.com/vwxyzjn/cleanrl
 6. Zhou, H., Lan, T., and Aggarwal, V. "Revisiting Discrete Soft Actor-Critic." arXiv:2209.10081, 2022. https://arxiv.org/abs/2209.10081
 
-Project repository: [elsayedelmandoh/atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)
+Project repository: [elsayedelmandoh/atari-rl-benchmarking](https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking)

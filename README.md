@@ -97,7 +97,7 @@ Weights & Biases: [atari-rl-benchmarking-checkpoint-rescore](https://forge.corew
 ### Clone
 
 ```bash
-git clone https://github.com/elsayedelmandoh/atari-rl-benchmarking.git
+git clone https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking.git
 cd atari-rl-benchmarking
 ```
 

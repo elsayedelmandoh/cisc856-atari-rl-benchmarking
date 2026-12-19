@@ -66,8 +66,8 @@ atari-record-playback = "src.inference.record_playback:main"
 packages = ["src/"]
 
 [project.urls]
-repository = "https://github.com/elsayedelmandoh/atari-rl-benchmarking"
-report = "https://github.com/elsayedelmandoh/atari-rl-benchmarking/blob/main/docs/deliverables/02-report.pdf"
+repository = "https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking"
+report = "https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking/blob/main/docs/deliverables/02-report.pdf"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
